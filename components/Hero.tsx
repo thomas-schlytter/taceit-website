@@ -44,10 +44,6 @@ export default function Hero() {
           TACE IT
         </h1>
         <div className="animate-rise flex flex-col items-start gap-6 [animation-delay:220ms] lg:col-span-4 lg:pb-4">
-          <p className="max-w-sm font-display text-[1.625rem] font-light italic leading-snug text-ink-2">
-            En familiebedrift i Tønsberg. Vi lager nettsider og digitale løsninger for bedrifter i
-            Vestfold, og har gjort det siden 2005.
-          </p>
           <a href="#prosjekter" className="btn btn-outline">
             Se prosjektene
           </a>
@@ -61,7 +57,7 @@ export default function Hero() {
         rel="noopener"
         aria-label="Utviklet av Schlytter Consult"
         title="Utviklet av Schlytter Consult"
-        className="absolute bottom-5 right-4 opacity-30 transition-[opacity,filter] duration-300 hover:opacity-100 hover:drop-shadow-[0_0_14px_oklch(100%_0_0/0.6)] focus-visible:opacity-100 sm:right-6 lg:right-16"
+        className="absolute bottom-5 right-4 opacity-60 transition-[opacity,filter] duration-300 hover:opacity-100 hover:drop-shadow-[0_0_14px_oklch(100%_0_0/0.6)] focus-visible:opacity-100 sm:right-6 lg:right-16"
       >
         <Image
           src="/images/schlytter-consult/icon-white.webp"
