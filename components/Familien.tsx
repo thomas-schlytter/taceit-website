@@ -12,10 +12,6 @@ export default function Familien() {
         >
           Familien
         </h2>
-        <p className="mx-auto mt-6 max-w-[38rem] font-display text-[clamp(1.375rem,0.6vw+1.1rem,1.75rem)] font-light italic leading-snug text-ink-2">
-          Tace IT AS er eid og drevet av familien. Ved siden av nettsidene tar vi vare på noen gamle
-          trehus i Øvre Langgate, Tønsbergs eldste gate.
-        </p>
 
         <div aria-hidden className="mx-auto my-14 flex max-w-xs items-center gap-4">
           <span className="h-px flex-1 bg-accent/30" />

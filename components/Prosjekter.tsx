@@ -51,17 +51,12 @@ export default function Prosjekter() {
   return (
     <section id="prosjekter" aria-labelledby="prosjekter-title" className="on-light bg-well py-24 text-well-ink lg:py-36">
       <Container>
-        <div className="grid gap-5 lg:grid-cols-12 lg:items-end lg:gap-10">
-          <h2
-            id="prosjekter-title"
-            className="font-display text-[clamp(3rem,5vw+1.25rem,5.75rem)] font-light leading-none lg:col-span-7"
-          >
-            Prosjekter
-          </h2>
-          <p className="max-w-md font-display text-[clamp(1.375rem,0.6vw+1.1rem,1.75rem)] font-light italic leading-snug text-well-muted lg:col-span-5 lg:pb-2">
-            Nettsider vi har laget for andre, og husene vi tar vare på.
-          </p>
-        </div>
+        <h2
+          id="prosjekter-title"
+          className="font-display text-[clamp(3rem,5vw+1.25rem,5.75rem)] font-light leading-none"
+        >
+          Prosjekter
+        </h2>
 
         <div className="mt-14 grid gap-16 md:grid-cols-2 md:gap-8">
           <figure>

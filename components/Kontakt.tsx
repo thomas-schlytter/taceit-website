@@ -8,7 +8,8 @@ const bigLink =
 export default function Kontakt() {
   return (
     <section id="kontakt" aria-labelledby="kontakt-title" className="relative isolate overflow-hidden py-24 lg:py-36">
-      {/* The second painting: a storm over the sea, behind the way in */}
+      {/* The second painting: a storm over the sea, behind the way in. Dimmed further than the hero,
+          because the storm is lighter and the text and form sit right on it */}
       <div className="absolute inset-0 -z-10 bg-shade">
         <Image
           src="/images/maleri/britt-schlytter-henrichsen-storm.webp"
@@ -16,7 +17,7 @@ export default function Kontakt() {
           fill
           unoptimized
           sizes="100vw"
-          className="object-cover object-[50%_82%] brightness-[0.85] saturate-[0.85]"
+          className="object-cover object-[50%_82%] sepia-[0.12] saturate-[0.7] brightness-[0.62]"
         />
         <div className="scrim-contact absolute inset-0" />
       </div>
@@ -29,9 +30,6 @@ export default function Kontakt() {
           >
             Ta kontakt.
           </h2>
-          <p className="max-w-sm font-display text-[1.625rem] font-light italic leading-snug text-ink-2">
-            Trenger du en ny nettside, eller vil du vite mer om det vi gjør? Erik svarer.
-          </p>
           <ul className="flex flex-col gap-3">
             <li>
               <a href="mailto:erik@taceit.no" className={bigLink}>

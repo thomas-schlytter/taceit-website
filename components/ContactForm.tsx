@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input";
 type State = "idle" | "sending" | "sent" | "error";
 
 const field =
-  "h-12 rounded-[2px] border-input bg-light/5 px-4 text-[0.9375rem] text-ink placeholder:text-muted focus-visible:ring-offset-0";
+  "h-12 rounded-[2px] border-input bg-light/5 px-4 text-[0.9375rem] text-ink placeholder:text-[oklch(80%_0.016_78)] focus-visible:ring-offset-0";
 
 export function ContactForm() {
   const [state, setState] = useState<State>("idle");
@@ -74,7 +74,7 @@ export function ContactForm() {
           required
           rows={4}
           placeholder="Hva kan vi hjelpe deg med?"
-          className="min-h-28 w-full rounded-[2px] border border-input bg-light/5 px-4 py-3 text-[0.9375rem] text-ink placeholder:text-muted focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-focus"
+          className="min-h-28 w-full rounded-[2px] border border-input bg-light/5 px-4 py-3 text-[0.9375rem] text-ink placeholder:text-[oklch(80%_0.016_78)] focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-focus"
         />
       </div>
       <Button
